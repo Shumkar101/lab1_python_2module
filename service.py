@@ -1,4 +1,3 @@
-import os
 
 class ServiceError(Exception):
     def __init__(self, status_code: int, code: str) -> None:
